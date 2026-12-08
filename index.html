@@ -924,8 +924,8 @@ const EMBED=!/claude|anthropic/i.test(location.hostname);
 const n=L.filter(done).length;
 
 document.getElementById('map').innerHTML=L.map((o,i)=>o.boss?
- `<a class="box lv boss" href="#level-${i+1}"><span class="bossart">${svg([boss])}<i class="spk s1"></i><i class="spk s2"></i><i class="spk s3"></i></span><div><div class="num px"><span>LEVEL 10 · FINAL STAGE</span></div><h3>${o.t}</h3><small>${o.th} · ใช้ครบทั้ง 9 หมวดแรก</small><div class="st px" style="margin-top:8px">${done(o)?'★ CLEAR':'▶ START'}</div></div></a>`:
- `<a class="box lv${done(o)?' done':''}" href="#level-${i+1}"><span class="peek" aria-hidden="true">${peek}</span><div class="num px"><span>LEVEL ${i+1}</span><span class="tag" style="background:${C[o.c]}">${i+1}</span></div><h3>${o.t}</h3><small>${o.th}</small><span class="st px">${done(o)?'★ CLEAR':'○ READY'}</span></a>`).join('');
+ `<a class="box lv boss" href="#level-${i+1}"><span class="bossart">${svg([boss])}<i class="spk s1"></i><i class="spk s2"></i><i class="spk s3"></i></span><div><div class="num px"><span>LEVEL 10 · FINAL STAGE</span></div><h3>${o.t}</h3><small>${o.th} · ใช้ครบทั้ง 9 หมวดแรก</small></div></a>`:
+ `<a class="box lv${done(o)?' done':''}" href="#level-${i+1}"><span class="peek" aria-hidden="true">${peek}</span><div class="num px"><span>LEVEL ${i+1}</span><span class="tag" style="background:${C[o.c]}">${i+1}</span></div><h3>${o.t}</h3><small>${o.th}</small></a>`).join('');
 
 document.getElementById('items').innerHTML=P.map((p,i)=>`<div class="box item"><span class="ic px">${i+1}</span><div><b class="px" style="font-size:10px">${p[0]}</b><span>${p[1]}</span></div></div>`).join('');
 
